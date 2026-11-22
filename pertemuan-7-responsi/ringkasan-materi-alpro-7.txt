@@ -1,0 +1,13 @@
+RINGKASAN MATERI — PERTEMUAN 7
+CAKUPAN RESPONSI PERTAMA
+
+Pertemuan ini merupakan responsi pertama dan tidak menambahkan materi baru. Cakupannya adalah kemampuan praktik dari pertemuan 1–6:
+- Dasar Python, print(), tipe data, operator aritmatika, dan penguraian masalah menjadi input, proses, dan output.
+- Variabel, input(), casting, string, serta keluaran dengan f-string.
+- Operator perbandingan dan logika serta percabangan.
+- Perulangan while dan for, range(), break, continue, serta nested loop.
+- Fungsi, parameter, argumen, return, dan local scope.
+- List, tuple, dictionary, set dasar, dan list of dictionary.
+
+Kemampuan yang dirangkum
+Mahasiswa menerjemahkan masalah menjadi langkah algoritma singkat, menerapkan konsep Python yang sesuai, menghasilkan program, dan memeriksa perilakunya melalui pengujian.
