@@ -1,0 +1,33 @@
+SOAL: PROGRAM REKAP NILAI MAHASISWA
+
+Buatlah program Python modular untuk menampilkan rekap nilai seorang mahasiswa.
+Program menerima nama mahasiswa, nilai tugas, nilai UTS, dan nilai UAS. Program
+kemudian menghitung nilai akhir dan menentukan predikat mahasiswa.
+
+Ketentuan program:
+1. Pisahkan program ke dalam tiga file: main.py, nilai.py, dan pesan.py.
+2. File main.py meminta nama dan nilai tugas, UTS, serta UAS dari pengguna.
+3. File nilai.py berisi fungsi-fungsi berikut:
+   - hitung_nilai_akhir(nilai_tugas, nilai_uts, nilai_uas), yang menghitung
+     rata-rata dari nilai tugas, UTS, dan UAS.
+   - tentukan_predikat(nilai_akhir), yang menentukan predikat berdasarkan
+     ketentuan berikut:
+       * A jika nilai akhir >= 81
+       * B jika nilai akhir >= 61
+       * C jika nilai akhir >= 41
+       * D jika nilai akhir < 41
+4. File pesan.py berisi fungsi cetak_hasil(nama, nilai_akhir, predikat) untuk
+   menampilkan nama mahasiswa, nilai akhir dengan dua angka di belakang koma,
+   dan predikatnya.
+5. Gunakan import untuk memanggil fungsi dari modul yang sesuai.
+
+Contoh:
+Masukkan nama mahasiswa: Budi
+Masukkan nilai tugas: 90
+Masukkan nilai UTS: 70
+Masukkan nilai UAS: 80
+
+Hasil Rekap Nilai
+Nama mahasiswa: Budi
+Nilai akhir: 80.00
+Predikat: B
