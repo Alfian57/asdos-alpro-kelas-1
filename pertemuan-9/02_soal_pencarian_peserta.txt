@@ -1,0 +1,22 @@
+SOAL: PENCARIAN PESERTA WORKSHOP BERDASARKAN NOMOR URUT
+
+Buatlah program Python untuk mencari nama peserta workshop berdasarkan nomor
+urut. Data peserta disimpan dalam sebuah list.
+
+Contoh data awal: ["Hezy", "Dhuhri", "Rusli"]. Nomor urut peserta dimulai dari
+1, sehingga peserta pertama adalah nomor 1 dan peserta ketiga adalah nomor 3.
+
+Ketentuan program:
+1. Tampilkan menu untuk mencari peserta atau keluar dari program.
+2. Program dapat digunakan berulang kali sampai pengguna memilih keluar.
+3. Saat pengguna memilih pencarian, tampilkan daftar peserta terlebih dahulu,
+   satu nama per baris beserta nomor urutnya.
+4. Minta nomor urut dan tampilkan nama peserta yang sesuai.
+5. Gunakan try-except untuk menangani IndexError jika nomor urut melebihi
+   jumlah peserta. Tampilkan pesan yang jelas dan biarkan program tetap berjalan.
+6. Gunakan finally untuk selalu menampilkan pesan bahwa pencarian selesai,
+   baik peserta ditemukan maupun tidak.
+7. Jika pilihan menu tidak tersedia, tampilkan pesan bahwa menu tidak valid.
+8. Jika input nomor urut bukan bilangan bulat, tangani ValueError dengan pesan
+   yang sesuai.
+9. Tolak nomor urut kurang dari 1 dengan percabangan.

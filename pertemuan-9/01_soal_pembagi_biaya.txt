@@ -1,0 +1,19 @@
+SOAL: PROGRAM PEMBAGI BIAYA KEGIATAN KELAS
+
+Buatlah program Python untuk membagi biaya kegiatan kelas secara rata kepada
+peserta. Program menerima total biaya dan jumlah peserta. Fungsi perhitungan
+mengembalikan biaya yang harus dibayar setiap peserta.
+
+Ketentuan program:
+1. Tampilkan menu untuk menghitung biaya per orang atau keluar dari program.
+2. Program dapat digunakan berulang kali sampai pengguna memilih keluar.
+3. Buat fungsi hitung_biaya_per_orang(total_biaya, jumlah_peserta) yang
+   mengembalikan hasil pembagian total biaya dengan jumlah peserta.
+4. Gunakan try-except untuk menangani kondisi berikut:
+   - Jika total biaya atau jumlah peserta bukan bilangan bulat, tampilkan pesan
+     bahwa input harus berupa bilangan bulat.
+   - Jika jumlah peserta 0, tangani ZeroDivisionError dan tampilkan pesan yang
+     sesuai.
+5. Gunakan finally untuk selalu menampilkan pesan bahwa percobaan perhitungan
+   telah selesai, baik perhitungan berhasil maupun terjadi error.
+6. Jika pilihan menu tidak tersedia, tampilkan pesan bahwa menu tidak valid.

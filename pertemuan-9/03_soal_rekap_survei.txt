@@ -1,0 +1,16 @@
+SOAL: REKAP SURVEI KEPUASAN PRAKTIKUM
+
+Buatlah program Python untuk merekap nilai survei kepuasan praktikum. Skala
+kepuasan yang digunakan adalah 1 sampai 5. Program tidak perlu memeriksa apakah
+nilai yang dimasukkan berada dalam rentang tersebut.
+
+Ketentuan program:
+1. Minta nilai kepuasan secara berulang. Pengguna mengetik "selesai" untuk
+   mengakhiri input.
+2. Simpan nilai yang valid ke dalam sebuah list.
+3. Jika input bukan bilangan bulat, tangani ValueError dengan menampilkan pesan
+   yang jelas. Program tetap meminta input berikutnya dan tidak menyimpan input
+   yang salah.
+4. Setelah input berakhir, tampilkan jumlah respons valid dan rata-ratanya.
+5. Jika belum ada respons valid, tampilkan pesan bahwa data belum tersedia.
+   Pastikan program tidak membagi dengan nol.
