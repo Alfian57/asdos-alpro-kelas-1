@@ -1,0 +1,18 @@
+SOAL: PROGRAM DAFTAR TUGAS (TO-DO LIST)
+
+Buatlah program Python untuk mencatat dan menampilkan daftar tugas (to-do list)
+menggunakan file teks. Data tugas disimpan di dalam file tugas.txt dengan
+ketentuan satu tugas per baris.
+
+Ketentuan program:
+1. Tampilkan menu untuk menampilkan tugas, menambahkan tugas, atau keluar dari
+   program.
+2. Program dapat digunakan berulang kali sampai pengguna memilih keluar.
+3. Buat fungsi cetak_menu() untuk menampilkan pilihan menu.
+4. Buat fungsi tampilkan_tugas() untuk membaca seluruh tugas dari file
+   tugas.txt dengan mode "r", lalu menampilkannya satu tugas per baris.
+5. Buat fungsi tambahkan_tugas(tugas) untuk menambahkan tugas baru ke akhir
+   file tugas.txt dengan mode "a" (setiap tugas ditulis pada baris baru).
+6. Saat pengguna memilih menu tambah tugas, minta input tugas baru lalu panggil
+   fungsi tambahkan_tugas(tugas).
+7. Jika pilihan menu tidak tersedia, tampilkan pesan bahwa pilihan tidak valid.
