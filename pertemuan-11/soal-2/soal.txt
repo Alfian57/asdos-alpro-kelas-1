@@ -1,0 +1,25 @@
+SOAL: PROGRAM PERMAINAN BATU GUNTING KERTAS
+
+Buatlah program Python untuk permainan Batu Gunting Kertas melawan komputer
+menggunakan library bawaan random. Pilihan yang tersedia disimpan dalam sebuah
+list, yaitu ["batu", "gunting", "kertas"].
+
+Ketentuan program:
+1. Impor library random untuk menentukan pilihan komputer secara acak dengan
+   mengambil salah satu elemen dari list pilihan (misalnya menggunakan indeks
+   acak).
+2. Tampilkan menu untuk mulai bermain atau keluar dari program.
+3. Program dapat digunakan berulang kali sampai pengguna memilih keluar.
+4. Buat fungsi cetak_menu() untuk menampilkan pilihan menu utama.
+5. Buat fungsi tentukan_pemenang(pemain, komputer) yang mengembalikan hasil
+   permainan ("Seri", "Menang", atau "Kalah") berdasarkan aturan berikut:
+   - Jika pilihan pemain sama dengan pilihan komputer -> Seri.
+   - Batu mengalahkan gunting, gunting mengalahkan kertas, dan kertas
+     mengalahkan batu -> Menang.
+   - Selain kondisi di atas -> Kalah.
+6. Saat pengguna memilih bermain, minta input pilihan pemain ("batu", "gunting",
+   atau "kertas"), lalu tampilkan pilihan pemain, pilihan komputer, dan hasil
+   akhirnya.
+7. Jika input pilihan pemain tidak termasuk dalam ["batu", "gunting", "kertas"],
+   tampilkan pesan bahwa pilihan tidak valid tanpa menghentikan program.
+8. Jika pilihan menu tidak tersedia, tampilkan pesan bahwa pilihan tidak valid.

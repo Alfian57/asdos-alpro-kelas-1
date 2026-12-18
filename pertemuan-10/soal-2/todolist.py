@@ -1,5 +1,10 @@
 """Program daftar tugas sederhana menggunakan file teks."""
 
+from pathlib import Path
+
+
+FILE_TUGAS = Path(__file__).with_name("tugas.txt")
+
 
 def cetak_menu():
     # Tampilkan pilihan yang bisa dipilih pengguna.
@@ -10,8 +15,8 @@ def cetak_menu():
 
 
 def tampilkan_tugas():
-    # Mode "r" digunakan untuk membaca isi file todolist.txt.
-    with open("todolist.txt", "r", encoding="utf-8") as file:
+    # Mode "r" digunakan untuk membaca isi file tugas.txt.
+    with FILE_TUGAS.open("r", encoding="utf-8") as file:
         daftar_tugas = file.readlines()
 
     # Beri tahu pengguna jika file belum berisi tugas apa pun.
@@ -27,7 +32,7 @@ def tampilkan_tugas():
 
 def tambahkan_tugas(tugas):
     # Mode "a" menambahkan tugas ke akhir file tanpa menghapus isi sebelumnya.
-    with open("todolist.txt", "a", encoding="utf-8") as file:
+    with FILE_TUGAS.open("a", encoding="utf-8") as file:
         # Karakter \n memastikan tugas berikutnya ditulis pada baris baru.
         file.write(f"{tugas}\n")
 
